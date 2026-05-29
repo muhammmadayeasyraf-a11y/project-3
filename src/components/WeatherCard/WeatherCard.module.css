@@ -1,0 +1,79 @@
+.weatherCard {
+  padding: 28px;
+  border-radius: 32px;
+  background: rgba(15, 23, 42, 0.74);
+  border: 1px solid rgba(255,255,255,0.12);
+  backdrop-filter: blur(24px);
+  box-shadow: 0 28px 80px rgba(0,0,0,0.24);
+  display: grid;
+  gap: 22px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.city {
+  margin: 0;
+  font-size: 1.55rem;
+  font-weight: 700;
+}
+
+.condition {
+  margin: 8px 0 0;
+  color: #94a3b8;
+}
+
+.weatherIcon {
+  width: 120px;
+  height: 120px;
+}
+
+.mainInfo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.mainInfo h2 {
+  font-size: clamp(3rem, 6vw, 4rem);
+  margin: 0;
+}
+
+.badge {
+  display: inline-flex;
+  padding: 12px 18px;
+  border-radius: 999px;
+  background: rgba(96, 165, 250, 0.16);
+  color: #dbeafe;
+  font-weight: 600;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 16px;
+}
+
+.statItem {
+  padding: 18px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 22px;
+}
+
+.statItem span {
+  display: block;
+  color: #94a3b8;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+.statItem strong {
+  font-size: 1.15rem;
+}
